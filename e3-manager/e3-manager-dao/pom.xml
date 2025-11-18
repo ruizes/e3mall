@@ -29,6 +29,7 @@
 		<dependency>
 			<groupId>com.github.pagehelper</groupId>
 			<artifactId>pagehelper</artifactId>
+			<version>3.4.2</version>
 		</dependency>
 		<!-- MySql -->
 		<dependency>
